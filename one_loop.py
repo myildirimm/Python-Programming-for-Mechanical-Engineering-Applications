@@ -1,7 +1,7 @@
 """
 Course review: one loop, every machine (Pygame edition)
 
-STUDENT COPY: fill in TODO 1-3 in Simulation.run() below. Until then nothing moves,
+Fill in TODO 1-3 in Simulation.run() below. Until then nothing moves,
 in any of the four windows. Then run arm.py, drone.py, rocket.py and car.py.
 
 arm.py, drone.py, rocket.py and car.py each describe one machine as a class with the
